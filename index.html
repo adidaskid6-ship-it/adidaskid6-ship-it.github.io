@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Pro Plumbing of Camarillo | Camarillo, CA Plumbing Services</title>
+  <meta name="description" content="All Pro Plumbing of Camarillo provides residential and commercial plumbing services in Camarillo and Ventura County. Call (805) 200-9482." />
+  <style>
+    :root {
+      --navy: #0f2741;
+      --blue: #1d74d6;
+      --blue-dark: #155cad;
+      --light: #f5f8fc;
+      --text: #1f2937;
+      --muted: #667085;
+      --white: #ffffff;
+      --border: #dbe4ef;
+      --accent: #16a34a;
+      --shadow: 0 18px 45px rgba(15, 39, 65, 0.12);
+      --radius: 18px;
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: min(100% - 32px, var(--max));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      background: var(--navy);
+      color: #d9e7f8;
+      font-size: 14px;
+    }
+
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(219, 228, 239, 0.9);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .brand-badge {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, var(--blue), var(--navy));
+      color: var(--white);
+      font-size: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .brand small {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--text);
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 22px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-weight: 700;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--blue);
+      color: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .btn-primary:hover { background: var(--blue-dark); }
+
+    .btn-secondary {
+      background: var(--white);
+      color: var(--navy);
+      border: 1px solid var(--border);
+    }
+
+    .hero {
+      background:
+        radial-gradient(circle at top left, rgba(29, 116, 214, 0.14), transparent 30%),
+        linear-gradient(180deg, #f8fbff 0%, #eff5fc 100%);
+      padding: 72px 0 52px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(29, 116, 214, 0.12);
+      color: var(--blue-dark);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(36px, 5vw, 64px);
+      line-height: 1.02;
+      margin: 16px 0;
+      color: var(--navy);
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #44556b;
+      max-width: 60ch;
+      margin: 0 0 24px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .hero-points {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .hero-point,
+    .card,
+    .service,
+    .contact-card,
+    .faq-item,
+    .review,
+    .stat,
+    .trust-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-point {
+      padding: 16px;
+    }
+
+    .hero-point strong {
+      display: block;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .hero-card {
+      padding: 28px;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+    }
+
+    .estimate-box {
+      padding: 22px;
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 22px;
+      margin-top: 18px;
+    }
+
+    .estimate-box h3 { margin-top: 0; font-size: 24px; }
+    .estimate-box ul { padding-left: 18px; margin-bottom: 0; }
+
+    section { padding: 72px 0; }
+
+    .section-head {
+      margin-bottom: 30px;
+      max-width: 720px;
+    }
+
+    .section-head h2 {
+      margin: 0 0 10px;
+      font-size: clamp(28px, 4vw, 42px);
+      color: var(--navy);
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: -24px;
+    }
+
+    .stat {
+      padding: 24px;
+      text-align: center;
+    }
+
+    .stat h3 {
+      margin: 0;
+      font-size: 34px;
+      color: var(--blue);
+    }
+
+    .stat p { margin: 8px 0 0; color: var(--muted); }
+
+    .grid-3,
+    .reviews,
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .service,
+    .review,
+    .trust-item,
+    .faq-item,
+    .contact-card,
+    .card {
+      padding: 24px;
+    }
+
+    .service h3,
+    .review h3,
+    .contact-card h3,
+    .faq-item h3,
+    .card h3,
+    .trust-item h3 {
+      margin-top: 0;
+      color: var(--navy);
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: rgba(29, 116, 214, 0.1);
+      color: var(--blue);
+      font-size: 24px;
+      margin-bottom: 14px;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .checklist {
+      list-style: none;
+      padding: 0;
+      margin: 18px 0 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .checklist li::before {
+      content: "✔";
+      color: var(--accent);
+      font-weight: 800;
+      margin-right: 10px;
+    }
+
+    .cta {
+      background: linear-gradient(135deg, var(--navy), #17395f);
+      color: var(--white);
+      border-radius: 28px;
+      padding: 38px;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .cta h2 { margin: 0 0 10px; font-size: clamp(28px, 4vw, 40px); }
+    .cta p { margin: 0; max-width: 56ch; color: #dce8f7; }
+
+    .service-areas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .pill {
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: var(--light);
+      border: 1px solid var(--border);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .review-stars {
+      color: #f59e0b;
+      font-size: 18px;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    form {
+      display: grid;
+      gap: 14px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      font: inherit;
+    }
+
+    textarea { min-height: 140px; resize: vertical; }
+
+    .fineprint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .faq-item p {
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    footer {
+      background: #0c1f35;
+      color: #d4e2f2;
+      padding: 28px 0;
+      margin-top: 72px;
+    }
+
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .muted { color: var(--muted); }
+    .text-white { color: var(--white); }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .split,
+      .contact-grid,
+      .grid-3,
+      .reviews,
+      .trust-grid,
+      .stats {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-points { grid-template-columns: 1fr; }
+      .nav { align-items: flex-start; flex-direction: column; }
+    }
+
+    @media (max-width: 680px) {
+      h1 { font-size: 38px; }
+      section { padding: 54px 0; }
+      .cta { padding: 28px; }
+      .nav-links { gap: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <div>Licensed plumbing contractor serving Camarillo and Ventura County</div>
+      <div>Call now: <strong>(805) 200-9482</strong></div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a href="#home" class="brand">
+        <div class="brand-badge">🔧</div>
+        <div>
+          <small>Trusted Local Plumber</small>
+          All Pro Plumbing of Camarillo
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#areas">Service Areas</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn btn-primary">Request Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Camarillo Plumbing Services</span>
+          <h1>Professional Plumbing Help for Homes and Businesses</h1>
+          <p>
+            All Pro Plumbing of Camarillo helps residential and commercial customers with plumbing repair,
+            maintenance, and installation work across Camarillo and Ventura County.
+          </p>
+
+          <div class="hero-actions">
+            <a href="tel:18052009482" class="btn btn-primary">Call (805) 200-9482</a>
+            <a href="#contact" class="btn btn-secondary">Get a Free Estimate</a>
+          </div>
+
+          <div class="hero-points">
+            <div class="hero-point">
+              <strong>Residential & Commercial</strong>
+              Plumbing solutions for homes, rentals, offices, and commercial properties.
+            </div>
+            <div class="hero-point">
+              <strong>Local Ventura County Service</strong>
+              Based in Camarillo and serving nearby communities with fast scheduling.
+            </div>
+            <div class="hero-point">
+              <strong>Built on Experience</strong>
+              In business since 2011 with a California contractor license on file.
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card card">
+          <h3>Need plumbing service?</h3>
+          <p class="muted">
+            From leaks and clogged drains to fixture upgrades and maintenance, we help you get the job done right.
+          </p>
+
+          <div class="estimate-box">
+            <h3>Request Service Today</h3>
+            <ul>
+              <li>Plumbing repairs</li>
+              <li>Drain and sewer solutions</li>
+              <li>Fixture installs and replacements</li>
+              <li>Commercial and residential service</li>
+            </ul>
+          </div>
+
+          <p class="fineprint">
+            Fastest way to reach us: call <strong>(805) 200-9482</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="container stats">
+      <div class="stat">
+        <h3>2011</h3>
+        <p>Business start year</p>
+      </div>
+      <div class="stat">
+        <h3>15+</h3>
+        <p>Years in business</p>
+      </div>
+      <div class="stat">
+        <h3>93012</h3>
+        <p>Camarillo home base</p>
+      </div>
+      <div class="stat">
+        <h3>Ventura</h3>
+        <p>County service area</p>
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Plumbing Services</h2>
+          <p>
+            Built as a full-featured business site so you can decide later what to keep. These service blocks are designed to rank well, convert calls, and look professional.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="service">
+            <div class="service-icon">🚰</div>
+            <h3>Leak Detection & Repair</h3>
+            <p>Fast help for visible leaks, hidden pipe leaks, dripping fixtures, and water pressure issues.</p>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">🚿</div>
+            <h3>Drain Cleaning</h3>
+            <p>Clear sinks, tubs, toilets, and backed-up drains before they turn into bigger plumbing problems.</p>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">🔥</div>
+            <h3>Water Heater Service</h3>
+            <p>Water heater troubleshooting, replacement, installation, and maintenance for dependable hot water.</p>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">🛁</div>
+            <h3>Fixture Installation</h3>
+            <p>Install or replace faucets, sinks, toilets, garbage disposals, showers, and other plumbing fixtures.</p>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">🏢</div>
+            <h3>Commercial Plumbing</h3>
+            <p>Service for offices, retail locations, property managers, and other commercial plumbing needs.</p>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">🧰</div>
+            <h3>Maintenance & Repairs</h3>
+            <p>Preventive plumbing maintenance and dependable repair work to protect your property.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="background: var(--light);">
+      <div class="container split">
+        <div class="card">
+          <div class="section-head" style="margin-bottom: 0;">
+            <h2>About All Pro Plumbing of Camarillo</h2>
+            <p>
+              A clean, trust-building section with local credibility details for homeowners and commercial clients.
+            </p>
+          </div>
+          <ul class="checklist">
+            <li>Based in Camarillo, California</li>
+            <li>Serving Ventura County customers</li>
+            <li>Residential and commercial plumbing service</li>
+            <li>Owner-operated local business structure</li>
+            <li>California contractor license on file</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Why customers choose a local plumber</h3>
+          <p>
+            When customers need plumbing service, they want someone nearby, responsive, and experienced. This version of your website highlights local trust signals, clear service offerings, and strong call-to-action buttons to get more phone calls.
+          </p>
+          <p>
+            It is also set up so we can easily add real photos, coupons, financing, reviews, a gallery, a booking form, or city-specific service pages later.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta">
+          <div>
+            <h2>Plumbing problem? Let’s get it handled.</h2>
+            <p>
+              Whether it is a repair, installation, maintenance issue, or commercial plumbing request, call now to speak with All Pro Plumbing of Camarillo.
+            </p>
+          </div>
+          <a href="tel:18052009482" class="btn btn-primary">Call Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="areas">
+      <div class="container split">
+        <div>
+          <div class="section-head">
+            <h2>Service Areas</h2>
+            <p>
+              The business is listed in Camarillo and has historical references to nearby Ventura County communities.
+            </p>
+          </div>
+          <div class="service-areas">
+            <span class="pill">Camarillo</span>
+            <span class="pill">Somis</span>
+            <span class="pill">Newbury Park</span>
+            <span class="pill">Oxnard</span>
+            <span class="pill">Ventura County</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Good next upgrade</h3>
+          <p>
+            We can turn each service area into its own SEO landing page later, like “Plumber in Camarillo” or “Drain Cleaning in Oxnard,” to help this site show up in more searches.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section style="background: var(--light);">
+      <div class="container">
+        <div class="section-head">
+          <h2>Why this site converts</h2>
+          <p>These blocks are here to make the business look established, trustworthy, and easy to contact.</p>
+        </div>
+        <div class="trust-grid">
+          <div class="trust-item">
+            <h3>Clear phone-first layout</h3>
+            <p>Every major section encourages calls so people do not have to hunt for contact info.</p>
+          </div>
+          <div class="trust-item">
+            <h3>Local trust signals</h3>
+            <p>Camarillo, Ventura County, license references, and years-in-business help build confidence fast.</p>
+          </div>
+          <div class="trust-item">
+            <h3>Expandable design</h3>
+            <p>This can easily grow into a full business website with reviews, project photos, and more pages.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <h2>Reviews Section Placeholder</h2>
+          <p>
+            I added sample review cards so the page looks complete. We should replace these with real customer reviews before publishing.
+          </p>
+        </div>
+
+        <div class="reviews">
+          <div class="review">
+            <div class="review-stars">★★★★★</div>
+            <h3>Fast, professional service</h3>
+            <p>
+              “Showed up on time, explained the repair clearly, and got everything working again quickly.”
+            </p>
+            <p><strong>— Sample Review Layout</strong></p>
+          </div>
+
+          <div class="review">
+            <div class="review-stars">★★★★★</div>
+            <h3>Great local plumber</h3>
+            <p>
+              “Very responsive and easy to work with. We would call again for future plumbing issues.”
+            </p>
+            <p><strong>— Sample Review Layout</strong></p>
+          </div>
+
+          <div class="review">
+            <div class="review-stars">★★★★★</div>
+            <h3>Helped our business quickly</h3>
+            <p>
+              “Professional and efficient from start to finish. Great choice for commercial plumbing work.”
+            </p>
+            <p><strong>— Sample Review Layout</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" style="background: var(--light);">
+      <div class="container">
+        <div class="section-head">
+          <h2>Frequently Asked Questions</h2>
+          <p>Helpful FAQ sections can build trust and improve search visibility.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>What plumbing services do you offer?</h3>
+            <p>We can list residential plumbing, commercial plumbing, repairs, drain cleaning, fixture installation, maintenance, and water heater work.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Do you serve areas outside Camarillo?</h3>
+            <p>Yes. This draft includes Ventura County and nearby communities such as Somis, Newbury Park, and Oxnard.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How do customers request service?</h3>
+            <p>The site is built to drive calls first, but we can also add a quote form, text option, booking tool, or live chat.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <h3>Contact Information</h3>
+          <p><strong>Business:</strong> All Pro Plumbing of Camarillo</p>
+          <p><strong>Phone:</strong> <a href="tel:18052009482">(805) 200-9482</a></p>
+          <p><strong>Location:</strong> Camarillo, CA 93012</p>
+          <p><strong>Service Area:</strong> Ventura County</p>
+          <p><strong>Hours:</strong> Daily, 7:00 AM – 6:00 PM</p>
+          <p class="fineprint">
+            Want this to feel even more legit? Next we can add a Google Map, contact form backend, before/after photos, and your real logo.
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <h3>Request an Estimate</h3>
+          <form>
+            <input type="text" placeholder="Full Name" />
+            <input type="tel" placeholder="Phone Number" />
+            <input type="email" placeholder="Email Address" />
+            <select>
+              <option>Select a Service</option>
+              <option>Leak Repair</option>
+              <option>Drain Cleaning</option>
+              <option>Water Heater</option>
+              <option>Fixture Installation</option>
+              <option>Commercial Plumbing</option>
+              <option>Other</option>
+            </select>
+            <textarea placeholder="Tell us about your plumbing issue"></textarea>
+            <button type="button" class="btn btn-primary">Submit Request</button>
+          </form>
+          <p class="fineprint">This form is design-only for now. We can make it send real emails next.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <strong>All Pro Plumbing of Camarillo</strong><br />
+        Camarillo, CA 93012 · Ventura County Plumbing Services
+      </div>
+      <div>
+        <a href="tel:18052009482">(805) 200-9482</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
